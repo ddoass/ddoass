@@ -1,5 +1,4 @@
 # doas% whoami
-# doas% doas
 
 low-level developer & reverse engineer focused on XNU and Mainline Linux
 
